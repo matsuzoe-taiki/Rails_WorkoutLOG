@@ -1,3 +1,3 @@
 Rails.application.routes.draw do
-  root 'welcome#index'
+  root "workout#index"
 end

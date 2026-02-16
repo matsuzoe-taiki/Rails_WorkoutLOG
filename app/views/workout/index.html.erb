@@ -1,0 +1,15 @@
+<h1>トレーニング一覧</h1>
+
+
+
+<% if @workouts.any? %>
+  <% @workouts.each do |workout| %>
+    <div>
+        <h2><%= workout.name %></h2>
+        <small><%= workout.created_at.strftime("%Y年 %m月 %d日") %></small>
+    </div>
+    <hr>
+  <% end %>
+<% else %>
+  <p>まだ何もないっすよ</p>
+<% end %>
